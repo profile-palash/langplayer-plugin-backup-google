@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (prepared, not yet released)
+## 1.0.0 - 2026-12-30
 
 - First release: Google backup add-on for LangPlayer (plugin type
   `backup`, `auth: google`). Uploads LangPlayer backup archives to the
