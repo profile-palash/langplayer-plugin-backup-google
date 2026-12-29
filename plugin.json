@@ -1,0 +1,20 @@
+{
+    "apiVersion": 1,
+    "auth": "google",
+    "author": "Palash",
+    "entry": {
+        "file": "main.py",
+        "type": "python"
+    },
+    "help": "Back up your saved words to a private folder in your Google Drive. Only the latest backup is kept.",
+    "homepage": "https://github.com/profile-palash/langplayer-plugin-backup-google",
+    "hosts": [],
+    "id": "org.langplayer.backup.google",
+    "name": "Google backup",
+    "permissions": [
+        "network"
+    ],
+    "type": "backup",
+    "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-backup-google/main/latest.json",
+    "version": "1.0.0"
+}
