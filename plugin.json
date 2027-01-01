@@ -1,20 +1,38 @@
 {
-    "apiVersion": 1,
-    "auth": "google",
-    "author": "Palash",
-    "entry": {
-        "file": "main.py",
-        "type": "python"
-    },
-    "help": "Back up your saved words to a private folder in your Google Drive. Only the latest backup is kept.",
-    "homepage": "https://github.com/profile-palash/langplayer-plugin-backup-google",
-    "hosts": [],
-    "id": "org.langplayer.backup.google",
-    "name": "Google backup",
-    "permissions": [
-        "network"
-    ],
-    "type": "backup",
-    "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-backup-google/main/latest.json",
-    "version": "1.0.0"
+  "aliases": [],
+  "apiVersion": 1,
+  "auth": "google",
+  "authCapability": {
+    "provider": "google",
+    "token": "short-lived",
+    "type": "oauth",
+    "userKey": false
+  },
+  "author": "Palash",
+  "capabilities": [
+    "backup",
+    "restore",
+    "online"
+  ],
+  "category": "Backup",
+  "entry": {
+    "file": "main.py",
+    "type": "python"
+  },
+  "help": "Back up your saved words to a private folder in your Google Drive. Only the latest backup is kept.",
+  "homepage": "https://github.com/profile-palash/langplayer-plugin-backup-google",
+  "hosts": [],
+  "id": "org.langplayer.backup.google",
+  "languages": [],
+  "manifestVersion": 2,
+  "name": "Google backup",
+  "permissions": [
+    "network"
+  ],
+  "replaces": [],
+  "settingsSchemaVersion": 2,
+  "setup": true,
+  "type": "backup",
+  "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-backup-google/main/latest.json",
+  "version": "1.0.1"
 }

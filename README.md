@@ -73,3 +73,10 @@ Tests point the add-on at a local server with the
 
 MIT — see `LICENSE`. Google Drive is a third-party service; its terms
 apply to the requests this add-on makes.
+
+## Add-on contract
+
+`plugin.json` declares this add-on's category, capabilities,
+languages/hosts, sign-in needs, setup and settings schema version 2
+for LangPlayer's pluggable add-on core. The older fields stay, so
+LangPlayer 0.1.16 keeps working with it.
